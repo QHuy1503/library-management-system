@@ -1,0 +1,65 @@
+
+** Bà Lan - Trưởng phòng Thư viện (Primary Stakeholder)
+	50 tuổi, không thành thạo công nghệ
+	Muốn giảm khối lượng công việc thủ công
+
+
+** Anh Minh - Thủ thư (End User)
+	28 tuổi, sử dụng máy tính cơ bản
+	Phải xử lý mượn/trả sách hàng ngày
+
+
+** Em Hương - Sinh viên đại diện (End User)
+	20 tuổi, thành thạo công nghệ
+	Muốn tra cứu và mượn sách dễ dàng hơn
+
+
+** Anh Tuấn - IT Manager (Technical Stakeholder)
+	Quan tâm về bảo mật và khả năng bảo trì
+
+
+	
+/////// PHẦN CÂU HỎI CHO BÀ LAN ///////
+
+	YÊU CẦU BAN ĐẦU (Email từ Bà Lan)
+"Em ơi, chị cần một hệ thống để quản lý sách cho tiện. Bây giờ sinh viên muốn mượn sách phải đến tận quầy, tìm sách rất lâu. 
+Và mỗi lần kiểm kê sách chị đau đầu lắm. Em làm cho chị cái hệ thống tra cứu được, mượn trả tự động, còn gì nữa thì em nghĩ thêm nhé. 
+Ngân sách có hạn, làm đơn giản thôi!"
+
+==> Phân tích từ yêu cầu của bà Lan:
+Mục tiêu: quản lý sách dễ hơn, sinh viên có thể tra cứu, mượn/trả nhanh hơn, giảm khối lượng công việc kiểm kê.
+Giới hạn: ngân sách thấp - hệ thống phải đơn giản.
+
+Cụ thể hóa yêu cầu của bà Lan:
++ cần hệ thống trực tuyến (web/app) để sinh viên có thể tra cứu sách.
++ cần chức năng mượn/trả tự động (là quản lý phiếu mượn, hạn trả, tình trạng sách).
++ cần chức năng kiểm kê/thống kê số lượng sách.
++ phần quyền Admin, thủ thư, sinh viên (có thể cần).
+
+
+
+
+Câu hỏi để phỏng vấn bà Lan:
+
+1. “Hiện tại quy trình quản lý sách của thư viện mình đang thực hiện như thế nào ạ?”
+2. “Mỗi ngày trung bình có bao nhiêu lượt sinh viên mượn hoặc trả sách?”
+3. “Chị có thể mô tả giúp em một ngày làm việc điển hình của thủ thư không ạ?”
+4. “Chị gặp khó khăn gì nhất khi quản lý sách hoặc kiểm kê sách?”
+5. “Hiện nay thư viện lưu thông tin sách, phiếu mượn ở đâu? (Sổ, Excel, phần mềm cũ?)”
+6. “Tại sao việc tra cứu sách hiện tại mất nhiều thời gian?”
+7. “Có bao giờ bị mất sách hoặc trả nhầm sách không ạ?”
+8. “Chị muốn quản lý những thông tin nào của sách? (Tên, tác giả, thể loại, vị trí, số lượng, ISBN, trạng thái mượn/trả…)”
+9. “Hệ thống có cần hỗ trợ thêm/sửa/xóa sách không ạ?”
+10. “Sinh viên mượn sách có cần đăng nhập bằng tài khoản sinh viên không?”
+11. “Có cần ghi nhận hạn trả, tính phạt nếu trễ hạn không?”
+12. “Khi kiểm kê sách, chị cần xem báo cáo ở mức nào? (số lượng tồn, đang mượn, sách mất, hư hỏng...)”
+13. “Chị có muốn phân quyền theo vai trò (admin, nhân viên, sinh viên) không ạ?”
+14. “Trong các chức năng chị vừa nói, đâu là điều chị cần gấp nhất?”
+15. “Nếu chỉ được chọn 3 chức năng để làm trong giai đoạn đầu, chị sẽ chọn những chức năng nào?”
+16. “Ngân sách và thời gian chị mong muốn triển khai là khoảng bao lâu?”
+17. “Hệ thống này chị muốn dùng trên máy tính, hay cả điện thoại di động?”
+18. “Hiện nay thư viện có bao nhiêu đầu sách, tổng số bản sao khoảng bao nhiêu quyển?”
+19. “Mỗi sinh viên có được mượn tối đa bao nhiêu sách?”
+20. “Có những loại sách nào không được mượn về nhà (chỉ đọc tại chỗ) không ạ?”
+21. “Khi sinh viên làm mất sách, thư viện đang xử lý như thế nào?”
+22. "Thư viện có cần kết nối với hệ thống sinh viên của trường không?"
